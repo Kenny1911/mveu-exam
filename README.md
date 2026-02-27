@@ -80,3 +80,7 @@ docker compose down
 ```bash
 docker compose ps
 ```
+
+## Дизайн
+
+Макеты дизайна лежат в папке `design`.
