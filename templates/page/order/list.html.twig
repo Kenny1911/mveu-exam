@@ -36,10 +36,10 @@
             {% endfor %}
         </div>
     {% else %}
-        <h3>Вы пока не оставляли заявок</h3>
+        <h3 class="text-center">Вы пока не оставляли заявок</h3>
     {% endif %}
 
-    <div>
+    <div class="text-center">
         {% if prevPage %}
             <a href="{{ url('app_order_list', { page: prevPage, limit: limit | default(10) }) }}" class="btn btn-sm btn-primary">Назад</a>
         {% else %}
