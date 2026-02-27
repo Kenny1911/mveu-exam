@@ -17,6 +17,7 @@ use Symfony\Component\Form\Extension\Core\Type\SubmitType;
 use Symfony\Component\Form\Extension\Core\Type\TextareaType;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
+use Symfony\Component\HttpKernel\Attribute\MapQueryParameter;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Routing\Requirement\Requirement;
 use Symfony\Component\Uid\Uuid;
@@ -26,12 +27,29 @@ use Symfony\Component\Validator\Constraints as Assert;
 final class OrderController extends AbstractController
 {
     #[Route(name: 'app_order_list')]
-    public function list(EntityManagerInterface $em): Response
-    {
+    public function list(
+        EntityManagerInterface $em,
+        #[MapQueryParameter] int $page = 1,
+        #[MapQueryParameter] int $limit = 10,
+    ): Response {
         $user = $this->getUser() ?? throw $this->createAccessDeniedException();
-        $orders = $em->getRepository(Order::class)->findBy(['customer' => $user], ['date' => 'DESC']);
 
-        return $this->render('page/order/list.html.twig', ['orders' => $orders]);
+        $page = max($page, 1);
+        $limit = max($limit, 1);
+        $offset = ($page - 1) * $limit;
+
+        $count = $em->getRepository(Order::class)->count([]);
+        $orders = $em->getRepository(Order::class)->findBy(
+            criteria: ['customer' => $user],
+            orderBy: ['date' => 'DESC'],
+            limit: $limit,
+            offset: $offset,
+        );
+
+        $nextPage = $page * $limit < $count ? $page + 1 : null;
+        $prevPage = $page > 1 ? $page - 1 : null;
+
+        return $this->render('page/order/list.html.twig', ['orders' => $orders, 'nextPage' => $nextPage, 'prevPage' => $prevPage, 'limit' => $limit]);
     }
 
     #[Route(path: '/new', name: 'app_order_new')]

@@ -14,6 +14,7 @@ use Symfony\Component\Form\Extension\Core\Type\TextareaType;
 use Symfony\Component\Form\FormError;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
+use Symfony\Component\HttpKernel\Attribute\MapQueryParameter;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Routing\Requirement\Requirement;
 use Symfony\Component\Uid\Uuid;
@@ -23,11 +24,27 @@ use Symfony\Component\Validator\Constraints as Assert;
 final class AdminController extends AbstractController
 {
     #[Route(name: 'app_admin_order_list')]
-    public function bookingList(EntityManagerInterface $em): Response
-    {
-        $orders = $em->getRepository(Order::class)->findBy([], ['createdAt' => 'DESC']);
+    public function bookingList(
+        EntityManagerInterface $em,
+        #[MapQueryParameter] int $page = 1,
+        #[MapQueryParameter] int $limit = 10,
+    ): Response {
+        $page = max($page, 1);
+        $limit = max($limit, 1);
+        $offset = ($page - 1) * $limit;
 
-        return $this->render('page/admin/order-list.html.twig', ['orders' => $orders]);
+        $count = $em->getRepository(Order::class)->count([]);
+        $orders = $em->getRepository(Order::class)->findBy(
+            criteria: [],
+            orderBy: ['createdAt' => 'DESC'],
+            limit: $limit,
+            offset: $offset,
+        );
+
+        $nextPage = $page * $limit < $count ? $page + 1 : null;
+        $prevPage = $page > 1 ? $page - 1 : null;
+
+        return $this->render('page/admin/order-list.html.twig', ['orders' => $orders, 'nextPage' => $nextPage, 'prevPage' => $prevPage, 'limit' => $limit]);
     }
 
     #[Route(path: '/order/{id}', name: 'app_admin_order', requirements: ['id' => Requirement::UUID])]
