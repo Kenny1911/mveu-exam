@@ -1,0 +1,36 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Мои заявки{% endblock %}
+
+{% block body %}
+    <h1>Мои заявки</h1>
+
+    <p><a href="{{ url('app_order_new') }}" class="btn btn-primary">Оставить заявку</a></p>
+
+    {% if orders|length %}
+        <div class="row">
+            {% for order in orders %}
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>{{ order.service.title }}</h5>
+                            <p><b>{{ order.status.title }}</b></p>
+                            <p>{{ order.date | date }}</p>
+                            <p>{{ order.payType.title }}</p>
+
+                            {% if order.status.value != 'new' %}
+                                {% if order.comment %}
+                                    <p>Комментарий уже оставлен</p>
+                                {% else %}
+                                    <a href="{{ url('app_order_comment', { id: order.id }) }}">Оставить комментарий</a>
+                                {% endif %}
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <h4>Вы пока не оставляли заявок</h4>
+    {% endif %}
+{% endblock %}
