@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="100mm"
+   height="100mm"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="рисунок.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:lockguides="true"
+     inkscape:zoom="1.4930696"
+     inkscape:cx="-71.329562"
+     inkscape:cy="212.98405"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : -48.500004 : 1"
+       inkscape:vp_y="0 : 999.99995 : 0"
+       inkscape:vp_z="210 : -48.500004 : 1"
+       inkscape:persp3d-origin="105 : -98.000002 : 1"
+       id="perspective251" />
+  </defs>
+  <path
+     id="path1733"
+     style="fill:#e0d4d6;fill-opacity:1;stroke-width:0.629464"
+     d="M -84.101326 -34.823714 L -82.959794 -49.536511 L -76.613411 -62.83079 A 14.616399 14.757985 0 0 0 -92.616569 -60.614905 A 14.616399 14.757985 0 0 0 -96.826131 -44.869096 A 14.616399 14.757985 0 0 0 -84.101326 -34.823714 z M -84.326119 -40.507088 A 8.7762852 8.9798021 0 0 1 -91.966479 -46.619377 A 8.7762852 8.9798021 0 0 1 -89.438985 -56.200704 A 8.7762852 8.9798021 0 0 1 -79.829753 -57.548425 L -83.640889 -49.459513 L -84.326119 -40.507088 z "
+     transform="scale(-1)"
+     inkscape:label="ручка" />
+  <path
+     style="display:none;fill:#ffb380;fill-opacity:1;stroke-width:0.229665"
+     id="path757-7"
+     sodipodi:type="arc"
+     sodipodi:cx="48.280598"
+     sodipodi:cy="49.372105"
+     sodipodi:rx="16.283216"
+     sodipodi:ry="7.0228405"
+     sodipodi:start="0"
+     sodipodi:end="6.2813788"
+     sodipodi:arc-type="slice"
+     d="m 64.563814,49.372105 a 16.283216,7.0228405 0 0 1 -16.275862,7.022839 16.283216,7.0228405 0 0 1 -16.290564,-7.016496 16.283216,7.0228405 0 0 1 16.261148,-7.029177 16.283216,7.0228405 0 0 1 16.305252,7.010147 l -16.28319,0.01269 z"
+     inkscape:label="блюдце" />
+  <path
+     style="display:none;fill:#999999;fill-opacity:1;stroke-width:0.166677"
+     id="path757-6"
+     sodipodi:type="arc"
+     sodipodi:cx="51.577923"
+     sodipodi:cy="48.665047"
+     sodipodi:rx="12.627686"
+     sodipodi:ry="4.7697396"
+     sodipodi:start="0"
+     sodipodi:end="6.2809656"
+     sodipodi:arc-type="arc"
+     d="M 64.205608,48.665047 A 12.627686,4.7697396 0 0 1 51.58493,53.434786 12.627686,4.7697396 0 0 1 38.950245,48.67034 12.627686,4.7697396 0 0 1 51.556901,43.895314 12.627686,4.7697396 0 0 1 64.205577,48.654459"
+     inkscape:label="чашка тень"
+     sodipodi:open="true" />
+  <path
+     style="fill:#e0d4d6;fill-opacity:1;stroke-width:0.897067"
+     id="path757"
+     sodipodi:type="arc"
+     sodipodi:cx="48.109116"
+     sodipodi:cy="36.514576"
+     sodipodi:rx="38.739082"
+     sodipodi:ry="45.036121"
+     sodipodi:start="0"
+     sodipodi:end="3.1560631"
+     sodipodi:arc-type="slice"
+     d="M 86.848198,36.514576 A 38.739082,45.036121 0 0 1 67.316609,75.625162 38.739082,45.036121 0 0 1 28.416834,75.297959 38.739082,45.036121 0 0 1 9.3740891,35.862906 l 38.7350269,0.65167 z"
+     inkscape:label="чашка низ" />
+  <path
+     style="fill:#e0d4d6;fill-opacity:1;stroke-width:0.643303"
+     id="path757-3"
+     sodipodi:type="arc"
+     sodipodi:cx="-48.049042"
+     sodipodi:cy="-36.930424"
+     sodipodi:rx="38.739082"
+     sodipodi:ry="23.16044"
+     sodipodi:start="0"
+     sodipodi:end="3.1560631"
+     sodipodi:arc-type="slice"
+     d="m -9.3099594,-36.930424 a 38.739082,23.16044 0 0 1 -19.5315886,20.113153 38.739082,23.16044 0 0 1 -38.899775,-0.168268 38.739082,23.16044 0 0 1 -19.042745,-20.280015 l 38.735026,0.33513 z"
+     inkscape:label="чашка верх"
+     transform="scale(-1)" />
+  <ellipse
+     style="fill:#2b1100;stroke-width:0.539002"
+     id="path755"
+     cx="47.867298"
+     cy="34.037704"
+     rx="32.55793"
+     ry="15.178211"
+     inkscape:label="кофе" />
+</svg>
