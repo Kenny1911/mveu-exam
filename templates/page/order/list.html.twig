@@ -5,14 +5,10 @@
 {% block body %}
     <h1 class="text-center">Мои заявки</h1>
 
-    <div class="row">
-        <div class="col-md-3"></div>
-        <div class="col-md-6">
-            {% include "slider.html.twig" %}
-        </div>
-    </div>
-
-    <p class="text-center">
+    <p class=" d-none d-md-block">
+        <a href="{{ url('app_order_new') }}" class="btn btn-primary btn-sm">Оставить заявку</a>
+    </p>
+    <p class="text-center d-md-none">
         <a href="{{ url('app_order_new') }}" class="btn btn-primary btn-lg">Оставить заявку</a>
     </p>
 
@@ -40,6 +36,15 @@
             {% endfor %}
         </div>
     {% else %}
-        <h4>Вы пока не оставляли заявок</h4>
+        <h3>Вы пока не оставляли заявок</h3>
     {% endif %}
+
+    <hr>
+
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+            {% include "slider.html.twig" %}
+        </div>
+    </div>
 {% endblock %}
