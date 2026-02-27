@@ -3,9 +3,18 @@
 {% block title %}Мои заявки{% endblock %}
 
 {% block body %}
-    <h1>Мои заявки</h1>
+    <h1 class="text-center">Мои заявки</h1>
 
-    <p><a href="{{ url('app_order_new') }}" class="btn btn-primary">Оставить заявку</a></p>
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+            {% include "slider.html.twig" %}
+        </div>
+    </div>
+
+    <p class="text-center">
+        <a href="{{ url('app_order_new') }}" class="btn btn-primary btn-lg">Оставить заявку</a>
+    </p>
 
     {% if orders|length %}
         <div class="row">

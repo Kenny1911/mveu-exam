@@ -1,5 +1,16 @@
 {% extends "base.html.twig" %}
 
 {% block body %}
-    <h1>Home page</h1>
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+
+            <h1 class="text-center">Банкетам.Нет</h1>
+
+            {% include "slider.html.twig" %}
+
+            <p class="text-center mb-5"><a href="{{ url('app_order_new') }}" class="btn btn-primary btn-lg">Оставить заявку</a></p>
+        </div>
+    </div>
+
 {% endblock %}
